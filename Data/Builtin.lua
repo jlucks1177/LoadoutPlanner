@@ -1,11 +1,11 @@
 -- Generated daily by LoadoutPlannerSync (GitHub Actions). Do not edit by hand.
 -- Sources: parses.gg (free to reuse) and, when enabled, the Raider.IO API.
--- content-hash: ae8cfe32f4ed100bf639bff8f1d4ca2429ec6e2f
+-- content-hash: 0ad501494d1c16672d402f3db2f6a10f2f2cefb7
 LoadoutPlannerBuiltin = {
 	parses = {
 		source = "parses.gg",
 		cohort = "top10",
-		generated = "2026-12-05T19:19:57.933Z",
+		generated = "2026-12-06T19:19:55.471Z",
 		season = {
 			slug = "season-mn-2",
 			name = "MN Season 2",
@@ -1778,13 +1778,13 @@ LoadoutPlannerBuiltin = {
 				{
 					target = "The Blinding Vale",
 					isAll = false,
-					samples = 22,
+					samples = 23,
 					cohort = "all",
 					builds = {
 						{
 							code = "CsPAAAAAAAAAAAAAAAAAAAAAAMAzMMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEYsgZGzMDMAMMzAMzgB",
 							count = 3,
-							share = 0.136,
+							share = 0.13,
 						},
 					},
 				},
